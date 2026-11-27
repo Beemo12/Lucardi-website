@@ -2,7 +2,7 @@
 
 A school project: a webshop for the eyewear brand Lucardi, built with PHP. You can browse the summer sale, filter and search frames, view each product, and manage a shopping cart.
 
-<!-- Add a screenshot: drag an image into this file on GitHub -->
+<img width="1200" height="900" alt="lucardi-product" src="https://github.com/user-attachments/assets/a51f7499-e848-425e-9c79-6a998b2c500c" />
 
 > This is a school project, not the real Lucardi website. No orders are placed.
 
